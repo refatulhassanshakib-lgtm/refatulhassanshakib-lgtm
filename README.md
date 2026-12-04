@@ -53,8 +53,7 @@ I'm a university student focused on **Machine Learning and Computer Vision**. I 
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=refatulhassanshakib-lgtm&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=refatulhassanshakib-lgtm&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=refatulhassanshakib-lgtm&theme=tokyonight" alt="GitHub stats" />
 
 <img src="https://streak-stats.demolab.com?user=refatulhassanshakib-lgtm&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
